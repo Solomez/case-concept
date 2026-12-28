@@ -335,7 +335,6 @@ main .b5.sn .ar .set.set{transform:translate(calc(13vw - 407px*var(--kd)),var(--
 main .b5.cap .tx{position:relative;left:0;top:0;height:auto;padding:18px 16px 24px;display:flex;flex-direction:column}
 main .b5.cap .tx h1{order:-1}
 main .b5.cap .tx p:first-child,main .b5.cap .tx .q2{font-size:16px;line-height:22px;margin:0;color:rgba(255,255,255,.9)}
-main .b5.cap .tx p:first-child{color:var(--tx);font-weight:700}
 main .b5.cap .tx h1{font-size:var(--hf);line-height:.96;letter-spacing:-.05em;margin:0 0 8px -.045em;white-space:nowrap}
 main .b5.cap .tx .go{display:block;width:100%;height:56px;margin:24px 0 0;padding:0 16px;border-radius:12px;font-size:16px}
 .b5.in .big{display:none}
@@ -456,7 +455,8 @@ footer button:before{display:none}
 #top .logo{font-size:14px}
 .pay .bal{padding:0 10px}
 .lg.lg{display:none!important}}
-@media (min-width:700px) and (max-width:899px){.grid.cases{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (min-width:700px) and (max-width:899px){.mh1,.mh2{display:none}
+.grid.cases{grid-template-columns:repeat(4,minmax(0,1fr))}
 main .b5.sn{padding:0;height:360px;--sc:360px;--ks:.84;--kd:.62;--dy:20px;--hf:min(80px,9.700vw)}
 main .b5.sn .cl .set.set{transform:translate(calc(100vw - 1135px*var(--ks) - 20px),calc(336px - 326px*var(--ks))) scale(var(--ks))}
 main .b5.sn .ar .set.set{transform:translate(calc(100vw - 400px - 407px*var(--kd)),var(--dy)) scale(var(--kd))}
@@ -468,3 +468,53 @@ main .b5.cap .tx .go{width:auto;min-width:240px}
 #mf:after{right:-24px}
 .modes,#mc{scroll-padding:0 24px}
 footer{padding:0 12px;justify-content:flex-start}}
+@media (max-width:699px){main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;align-content:start;padding-left:16px!important;padding-right:16px!important}
+main>*{grid-column:1/-1;min-width:0}
+main>:is(#top,#ban,#mf,#mc){margin-left:-16px;margin-right:-16px}
+.sec,.grid.cases,.modes{display:contents!important}
+#more[hidden]{display:none!important}
+.hd,.sec>h2,.none,.t5{grid-column:1/-1}
+.hd{margin:24px 0 16px}
+.sec>h2{margin:0 0 16px}
+.q{margin-bottom:12px}
+.t5{width:auto;height:calc(160px*var(--tk,.95) + 12px)!important;margin:24px 0 36px}
+#more>h2{order:10}
+#more>h2:not(.m-only){display:none}
+#g2 .q{order:19}
+#g2 .q[data-k=daily]{order:11}
+#g2 .q[data-k=awp]{order:12}
+#g2 .q[data-k=ak]{order:13}
+#g2 .q[data-k=profit]{order:14}
+.t5:nth-child(2){order:15}
+#more>.mh2{order:16}
+#g2 .q[data-k=frost]{order:17}
+#g2 .q[data-k=starter]{order:17}
+#g2 .q[data-k=sidearm]{order:18}
+#g2 .q[data-k=smg]{order:19}
+.t5:nth-child(3){order:20}
+.t5:after{opacity:.9;width:18px;height:18px;-webkit-mask-size:18px}
+main>footer{order:30;margin:0 -16px}
+main .b5.sn{--sc:clamp(66vw,100svh - 318px,79.5vw);--dy:max(4px,calc(60px + env(safe-area-inset-top) + var(--sc) - 93vw))}
+main .b5.cap .tx{padding-top:14px}
+#mc{margin-top:24px}
+#mf{--gw:52px;height:84px;padding-top:26px;gap:24px;scroll-snap-type:x mandatory;scroll-padding:0 16px}
+#mf:after,#mf .ml br{display:none}
+#mf .ml{position:sticky;left:0;width:0;height:0;margin-right:-24px;overflow:visible}
+#mf .d span{letter-spacing:-.015em}
+#mf .ml{line-height:0;translate:0 -36px}
+#mf .d{height:52px;width:calc((100vw - 56px)/2);scroll-snap-align:start;grid-template-columns:var(--gw) minmax(0,1fr);gap:6px}
+#mf .d i{zoom:var(--gz,1.2)}}
+@media (max-width:379px){#mf{--gw:40px}
+#mf .d{gap:6px}}
+@media (max-width:899px){.q:not(.poor):not(.done) .pr{background:#5a6273}
+.q:active .pr.pr{background:#6b7488}
+.q:not(.done) .ft .pr{display:flex;justify-content:space-between;align-items:center;padding:0 12px}
+.q:not(.done) .ft .pr:after{content:"";width:18px;height:18px;opacity:.7;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10h14M11 4l6 6-6 6'/%3E%3C/svg%3E") center/18px no-repeat}
+main .b5.cap .tx .q2{display:none}
+main .b5.cap .tx p:first-child{color:#fff;font-weight:500}
+.q[data-k=daily]:not(.done){background:#0b4a4c}
+.q[data-k=daily]:not(.done) .nm{color:#bfe3e2}
+.nav-A #side .find,#side nav{margin-bottom:24px}
+.mt{margin-top:0}
+.mgo{padding-top:16px;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+.none .gb{padding:0 16px}}

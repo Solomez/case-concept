@@ -319,8 +319,6 @@ main{padding:0!important}}
 @media (max-width:1699px){.S{--up:72px;--dy:23px}}
 .S{--mid:15px;--tight:-2px}
 @media (max-width:1699px){.S{--mid:10px;--tight:-1px}}
-#B.up{top:calc(50% - 159px - var(--dy) + var(--mid))}
-#B.up:not(.post) #rar{margin-top:calc(12px + var(--tight))}
 #B.up .sum{font-size:var(--up);line-height:1.1;height:calc(56px + var(--dy))}
 #skip{right:32px;bottom:18.5%;z-index:7}
 @media (max-width:1699px){#skip{right:24px}}
@@ -328,12 +326,9 @@ main{padding:0!important}}
 @media (max-width:1699px){#B.post{bottom:46px;row-gap:36px}}
 #B.post #sum{display:none}
 #B.post>*{margin:0}
-#B.post #who,#B.post #rar{font-size:24px;line-height:32px;white-space:nowrap}
-#B.post #who{top:0}
-#B.post #who,#B.post #rar{color:var(--tx)}
-#B.post #who:after{content:","}
-#B.post #rar{margin-left:-10px;min-width:45%}
-#B.post #rar:first-letter{text-transform:lowercase}
+#B.post #who,#B.post #rar{flex-basis:100%;font-size:24px;line-height:32px;white-space:nowrap;color:var(--tx)}
+#B.post #rar{margin-top:-28px}
+@media (max-width:1699px){#B.post #rar{margin-top:-36px}}
 #B.post #sell{width:236px}
 #B.post #again{width:200px}
 #B.post .quiet{width:auto;margin:0 0 0 8px}
@@ -355,6 +350,23 @@ main{padding:0!important}}
 .won #in>.k:not(.got):hover .pt{opacity:1}
 .won #in>.k:not(.got):hover :is(.a,h4,b){opacity:1}
 #feed .own span{color:var(--tx)}
+.br{position:absolute;left:50%;top:166px;width:46px;height:4px;margin-left:-23px;border-radius:2px}
+.pp{display:inline-flex;gap:4px;margin-right:12px;vertical-align:-1px}
+.pp i{width:6px;height:18px;border-radius:2px;background:currentColor}
+.pp .no{opacity:.28}
+#rw{left:50%;bottom:20px;width:0;height:32px;z-index:6;font-size:24px;line-height:32px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;visibility:hidden;text-shadow:0 0 3px #07090d,0 0 14px #07090d,0 0 22px #07090d}
+@media (max-width:1699px){#rw{bottom:16px}}
+#rw>span{position:absolute;left:0;top:0;translate:-50% 0;display:flex;align-items:center}
+#rw .pp{margin-right:12px}
+.v3 .t{top:calc(50% - 147px)}
+.v3 .t .sum{margin-top:0}
+.v3 .t h1{top:0;margin-top:14px;white-space:nowrap}
+.v3 .t p{margin-top:0}
+.v3 #B.up:not(.post){top:calc(50% - 155px - var(--dy))}
+#B .pp{gap:3px;margin-right:8px;vertical-align:-2px}
+#B .pp i{width:5px;height:15px}
+#B.post .pp{gap:4px;margin-right:12px;vertical-align:-1px}
+#B.post .pp i{width:6px;height:18px}
 #tell{position:fixed;z-index:60;padding:12px 16px;border-radius:var(--r3);background:#f5f6fa;color:#10130a;font-size:var(--t3);line-height:24px;font-weight:700;pointer-events:none;opacity:0;transform:translateY(-12px);transition:opacity .2s,transform .3s var(--e)}
 #tell.on{opacity:1;transform:none}
 #sr{position:absolute;left:0;top:0;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -364,3 +376,7 @@ main{padding:0!important}}
 @media (prefers-reduced-motion:no-preference){.live .bob,.done .bob{animation:bob 5s ease-in-out infinite}
 .live .bars canvas,.done .bars canvas{animation:fly 6s ease-in-out infinite}
 .live .bars i:nth-child(2n) canvas,.done .bars i:nth-child(2n) canvas{animation-duration:7.5s;animation-delay:-3s}}
+#A .pz{margin-top:6px}
+#B:not(.post):not(.mul) #rar:not(:empty){margin-top:7px}
+#B.post:not(.mul) #rar{margin-top:-28px}
+@media (min-width:1700px){#B.post:not(.mul) #rar{margin-top:-20px}}
