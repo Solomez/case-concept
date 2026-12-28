@@ -68,8 +68,9 @@ nav .sel{font-weight:700}
 .gb{height:40px;padding:0 16px;border-radius:var(--r3);background:var(--btn);font-weight:700;transition:background .2s var(--e)}
 .gb:hover{background:var(--btn2)}
 .gb.sq{width:40px;padding:0;display:grid;place-items:center}
-.go{height:48px;padding:0 24px;border-radius:var(--r3);background:var(--lime);color:var(--ink);font-size:var(--t3);font-weight:700;text-align:center;transition:transform .2s var(--e)}
-.go:hover{transform:translateY(-1px)}
+.go{height:48px;padding:0 24px;border-radius:var(--r3);background:var(--lime);color:var(--ink);font-size:var(--t3);font-weight:700;text-align:center;transition:background .18s var(--e)}
+.go:hover{background:#e2ff3d}
+.go:active{background:#c2e600}
 .n{display:flex;gap:4px}
 .n button{width:48px;height:40px;border-radius:var(--r3);background:var(--btn);color:#b9bfcc;font-weight:500;text-align:center}
 .n .sel{font-weight:700;background:#566074;color:#fff}
@@ -86,8 +87,8 @@ nav .sel{font-weight:700}
 .logo .o{position:relative;display:inline-block;line-height:1;margin:0 .02em}
 .logo .o i{font-style:normal;display:block}
 .logo .o i+i{position:absolute;inset:0;opacity:0;clip-path:inset(-10% -10% calc(50% + 2px) -10%);transform-origin:12% 50%;transition:transform .3s var(--e)}
-.logo:hover .o i{clip-path:inset(calc(50% + 1px) -10% -10% -10%)}
-.logo:hover .o i+i{opacity:1;clip-path:inset(-10% -10% calc(50% + 2px) -10%);transform:translate(1px,-2px) rotate(-26deg)}
+.logo:hover .o i,.logo.open .o i{clip-path:inset(calc(50% + 1px) -10% -10% -10%)}
+.logo:hover .o i+i,.logo.open .o i+i{opacity:1;clip-path:inset(-10% -10% calc(50% + 2px) -10%);transform:translate(1px,-2px) rotate(-26deg)}
 [class*=nav-] #top{position:sticky;top:0;z-index:20;background:var(--bg)}
 [class*=nav-] nav button{font-size:var(--t3)}
 .pay{display:flex;height:40px;border-radius:var(--r3);background:var(--p2)}
