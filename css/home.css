@@ -286,3 +286,8 @@ main{padding-left:max(32px,(100% - 1760px)/2);padding-right:max(32px,(100% - 176
 .q.done{cursor:default}
 .sec[hidden]{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.lift .q:hover,.lift .q.on,.lift .q:active{transform:none!important}
+.lift .q:hover .art,.lift .q.on .art,.lift .q.peek .art{clip-path:inset(-40px -28px -80px)!important}
+.q .sum{right:124px!important;overflow:hidden;text-overflow:ellipsis}
+@media (min-width:1700px) and (max-width:2055px){.lift .q .win u{font-size:14px}.q .sum{right:120px!important}}
