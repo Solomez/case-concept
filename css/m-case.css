@@ -71,6 +71,7 @@ nav .sel{font-weight:700}
 .q .art{position:absolute;inset:0 0 80px;overflow:visible}
 .q .nm{position:absolute;left:16px;right:124px;overflow:hidden;text-overflow:ellipsis;bottom:40px;font-size:var(--t3);line-height:20px;color:var(--tx2);white-space:nowrap}
 .q .sum{position:absolute;left:16px;bottom:16px;font-size:var(--t3);line-height:20px;font-weight:700;white-space:nowrap}
+.hero{position:relative;height:340px;border-radius:var(--r1);overflow:hidden}
 [class*=nav-] #top{position:sticky;top:0;z-index:20;background:var(--bg)}
 [class*=nav-] nav button{font-size:var(--t3)}
 [class*=nav-] #side .list button{height:32px;color:var(--tx2)}
