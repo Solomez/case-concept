@@ -364,5 +364,3 @@ main{padding:0!important}}
 @media (prefers-reduced-motion:no-preference){.live .bob,.done .bob{animation:bob 5s ease-in-out infinite}
 .live .bars canvas,.done .bars canvas{animation:fly 6s ease-in-out infinite}
 .live .bars i:nth-child(2n) canvas,.done .bars i:nth-child(2n) canvas{animation-duration:7.5s;animation-delay:-3s}}
-
-canvas.w{pointer-events:none!important}
