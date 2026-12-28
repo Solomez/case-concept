@@ -317,19 +317,30 @@ body{min-width:0;font-size:16px;touch-action:manipulation;overscroll-behavior-y:
 .m-only{display:revert}
 .page{display:block}
 main{padding:0 0 calc(24px + env(safe-area-inset-bottom))!important}
-[class*=nav-] #top{position:sticky;top:0;z-index:20;height:calc(60px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;gap:12px;background:transparent;transition:background .16s var(--e)}
-#top.st{background:#1a4ee4}
-#top.low{background:var(--bg)}
+[class*=nav-] #top{--hb:#1a4ee4;position:sticky;top:0;z-index:20;height:calc(60px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;gap:0;background:var(--hb);transition:background .16s var(--e)}
+[class*=nav-] #top.low{--hb:var(--bg)}
+#top:after{content:"";position:absolute;left:0;right:0;top:calc(100% - 1px);height:29px;pointer-events:none;background:linear-gradient(var(--hb),color-mix(in srgb,var(--hb) 60%,transparent) 45%,transparent)}
+#top.st:after{height:15px}
 .mb{width:44px;height:44px;border-radius:12px;background:var(--p2);display:grid;place-items:center;flex:none}
 .mb:active{background:var(--btn2)}
-#top .logo{position:static;height:44px;margin:0 auto 0 0;padding:0;font-size:16px;letter-spacing:0;background:none;display:flex}
+#top .mb,.mh .mb{background:none}
+#top .mb:active,.mh .mb:active{background:rgba(255,255,255,.14)}
+#top .mb{margin-left:-12px}
+#top .logo{position:static;height:44px;margin:0 auto 0 0;padding:0;font-size:24px;letter-spacing:-.045em;background:none;display:flex}
 #top>.sq,#top>nav{display:none}
-.pay{height:44px;border-radius:12px}
-.pay .bal{padding:0 12px;line-height:44px;font-size:16px}
-.pay .gb{position:relative;width:44px;height:44px;padding:0;border-radius:12px;font-size:0!important}
-.pay .gb:before,.pay .gb:after{content:"";position:absolute;left:15px;top:21px;width:14px;height:2px;border-radius:1px;background:var(--tx)}
-.pay .gb:after{rotate:90deg}
-.pay .gb:active{background:#4a5160}
+.pay{height:44px;border-radius:12px;background:#3b68e8;transition:background .16s var(--e)}
+#top.low .pay{background:var(--btn2)}
+.pay{flex:0 1 auto;min-width:0;margin-left:12px}
+.pay .bal{display:flex;flex-wrap:wrap;min-width:0;height:44px;overflow:hidden;padding:0 8px 0 14px;line-height:44px;font-size:16px}
+.pay .gb{flex:none}
+#top .logo{flex:none}
+.pay .bal i{font-size:0}
+.pay .bal i:after{content:" G";white-space:pre;font-size:16px;color:var(--tx)}
+.pay .gb{position:relative;width:44px;height:44px;padding:0;background:none!important;font-size:0!important}
+.pay .gb:before,.pay .gb:after{content:"";position:absolute}
+.pay .gb:before{inset:4px;border-radius:8px;background:rgba(255,255,255,.26)}
+.pay .gb:after{inset:15px;background:linear-gradient(var(--tx),var(--tx)) 50%/100% 2px no-repeat,linear-gradient(var(--tx),var(--tx)) 50%/2px 100% no-repeat}
+.pay .gb:active:before{background:rgba(255,255,255,.4)}
 main .b5.sn{--ks:calc(var(--vw)*.00198);--kd:calc(var(--vw)*.00146);--hf:calc((100vw - 32px)/4.3);--sc:clamp(66vw,100svh - 344px,82vw);height:auto;border-radius:0;padding-top:var(--sc)}
 main .b5.sn{--dy:max(14px,calc(60px + env(safe-area-inset-top) + var(--sc) - 95vw))}
 main .b5:before{content:"";position:absolute;inset:calc(-60px - env(safe-area-inset-top)) 0 0;background:var(--bb)}
@@ -454,9 +465,9 @@ footer button:before{display:none}
 .mgo button{width:100%;height:56px;border-radius:12px;background:var(--lime);color:var(--ink);font-size:16px;font-weight:700;text-align:center}
 .mgo button:active{background:#c2e600}
 #toast{bottom:calc(24px + env(safe-area-inset-bottom))!important;width:max-content;max-width:calc(100vw - 32px);border-radius:12px!important;text-align:center}}
-@media (max-width:379px){[class*=nav-] #top{gap:10px;padding-left:12px;padding-right:12px}
-#top .logo{font-size:14px}
-.pay .bal{padding:0 10px}
+@media (max-width:379px){[class*=nav-] #top{padding-left:12px;padding-right:12px}
+#top .logo{letter-spacing:-.055em;margin-left:-4px}
+.pay .bal{padding:0 6px 0 12px}
 .lg.lg{display:none!important}}
 @media (min-width:700px) and (max-width:899px){.mh1,.mh2{display:none}
 .grid.cases{grid-template-columns:repeat(4,minmax(0,1fr))}
