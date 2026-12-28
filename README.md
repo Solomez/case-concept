@@ -1,1 +1,1 @@
-# case-concept
+# Case concept
