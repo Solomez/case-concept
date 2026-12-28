@@ -322,13 +322,11 @@ main{padding:0!important}}
 #B.up .sum{font-size:var(--up);line-height:1.1;height:calc(56px + var(--dy))}
 #skip{right:32px;bottom:18.5%;z-index:7}
 @media (max-width:1699px){#skip{right:24px}}
-#B.post{top:auto;bottom:47px;width:640px;display:flex;flex-wrap:wrap;gap:28px 16px;align-items:center}
-@media (max-width:1699px){#B.post{bottom:46px;row-gap:36px}}
+#B.post{top:auto;bottom:var(--low,46px);width:640px;display:flex;flex-wrap:wrap;gap:32px 16px;align-items:center}
 #B.post #sum{display:none}
 #B.post>*{margin:0}
-#B.post #who,#B.post #rar{flex-basis:100%;font-size:24px;line-height:32px;white-space:nowrap;color:var(--tx)}
-#B.post #rar{margin-top:-28px}
-@media (max-width:1699px){#B.post #rar{margin-top:-36px}}
+#B.post #who,#B.post #rar{flex-basis:100%;font-size:24px;line-height:28px;white-space:nowrap;color:var(--tx)}
+#B.post #rar{margin-top:-22px}
 #B.post #sell{width:236px}
 #B.post #again{width:200px}
 #B.post .quiet{width:auto;margin:0 0 0 8px}
@@ -358,11 +356,15 @@ main{padding:0!important}}
 @media (max-width:1699px){#rw{bottom:16px}}
 #rw>span{position:absolute;left:0;top:0;translate:-50% 0;display:flex;align-items:center}
 #rw .pp{margin-right:12px}
-.v3 .t{top:calc(50% - 147px)}
+#rw>span:before{content:"";position:absolute;inset:-1px -44px;z-index:-1;background:#0a0c10;filter:blur(9px)}
+.v3 .t{top:calc(50% - 158px)}
 .v3 .t .sum{margin-top:0}
-.v3 .t h1{top:0;margin-top:14px;white-space:nowrap}
-.v3 .t p{margin-top:0}
-.v3 #B.up:not(.post){top:calc(50% - 155px - var(--dy))}
+.v3 .t h1{top:0;margin-top:16px;line-height:22px;white-space:nowrap}
+.v3 .t p{margin-top:10px;line-height:22px}
+.v3 #B.up .sum{line-height:1;height:var(--up)}
+.v3 #B.up:not(.post){top:calc(50% - 175px)}
+@media (max-width:1699px){.v3 #B.up:not(.post){top:calc(50% - 171px)}}
+#rar em{font-style:normal;font-weight:700}
 #B .pp{gap:3px;margin-right:8px;vertical-align:-2px}
 #B .pp i{width:5px;height:15px}
 #B.post .pp{gap:4px;margin-right:12px;vertical-align:-1px}
@@ -376,7 +378,3 @@ main{padding:0!important}}
 @media (prefers-reduced-motion:no-preference){.live .bob,.done .bob{animation:bob 5s ease-in-out infinite}
 .live .bars canvas,.done .bars canvas{animation:fly 6s ease-in-out infinite}
 .live .bars i:nth-child(2n) canvas,.done .bars i:nth-child(2n) canvas{animation-duration:7.5s;animation-delay:-3s}}
-#A .pz{margin-top:6px}
-#B:not(.post):not(.mul) #rar:not(:empty){margin-top:7px}
-#B.post:not(.mul) #rar{margin-top:-28px}
-@media (min-width:1700px){#B.post:not(.mul) #rar{margin-top:-20px}}
